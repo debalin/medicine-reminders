@@ -1,0 +1,31 @@
+# 🤖 AGENTS.md — Guidelines for AI Coding Assistants
+
+This repository follows strict architectural, documentation, and development practices. Any AI agent working on this codebase must read, understand, and comply with the guidelines below.
+
+---
+
+## 🎯 1. Repository Purpose & Scope
+
+**CareMeds** is an open-source, high-reliability medicine management application designed for handheld Android devices and Wear OS companions (Google Pixel Watch).
+
+---
+
+## 🏛️ 2. Architectural Principles (2-Way Doors)
+
+- **Kotlin Multiplatform Core (`:shared`)**: Core business logic, data models, persistence schemas, time calculation engines, and sync protocols must be implemented in the `:shared` module using Kotlin Multiplatform (KMP). This ensures a "2-way door" architecture that keeps domain logic 100% platform-agnostic and ready for future iOS / Apple Watch expansion.
+- **Modular Frontend Architecture**: Platform-specific user interfaces must reside strictly within their designated modules (`:app` for Android handheld Jetpack Compose, `:wear` for Wear OS Compose).
+
+---
+
+## 📝 3. Decision Logging & Wiki Documentation Policy
+
+- **Mandatory Decision Documentation**: Behind *every* major product requirement or technical design decision, there must be a dedicated page in the project's [GitHub Wiki](https://github.com/debalin/medicine-reminders/wiki) explaining the decision, rationale, and trade-offs.
+- **Central Decision Log**: The root `Home` wiki page must maintain an up-to-date **Decision Log** capturing all key product, UX, and architectural decisions made throughout the lifecycle of the project.
+
+---
+
+## 🧪 4. Development & Verification Workflow
+
+- **Empirical Verification**: Never claim a feature is complete or a bug is fixed without running automated tests (`./gradlew test`) and verifying clean build compilation (`./gradlew assembleDebug`).
+- **Conventional Commits**: Use clean commit messages adhering to standard prefixes (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `arch:`).
+- **Issue Reference**: Link corresponding GitHub issue numbers in commit messages and pull requests.
