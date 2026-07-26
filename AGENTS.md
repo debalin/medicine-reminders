@@ -31,8 +31,9 @@ This repository follows strict architectural, documentation, and development pra
 
 ---
 
-## 🧪 5. Development & Verification Workflow
+## 🧪 5. Development, Testing & Verification Workflow
 
-- **Empirical Verification**: Never claim a feature is complete or a bug is fixed without running automated tests (`./gradlew test`) and verifying clean build compilation (`./gradlew assembleDebug`).
+- **Mandatory Integration & E2E Testing**: Whenever a new end-to-end user flow, screen transition, or core system feature is introduced (e.g. adding a medicine, triggering an alarm, skipping a dose), you **must add corresponding automated integration tests** (Room DB tests, Compose UI tests, or service integration tests).
+- **Empirical Verification**: Never claim a feature is complete or a bug is fixed without running automated unit/integration tests (`./gradlew test connectedCheck`) and verifying clean build compilation (`./gradlew assembleDebug`).
 - **Conventional Commits**: Use clean commit messages adhering to standard prefixes (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `arch:`).
 - **Issue Reference**: Link corresponding GitHub issue numbers in commit messages and pull requests.
