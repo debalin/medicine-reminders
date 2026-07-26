@@ -17,14 +17,21 @@ This repository follows strict architectural, documentation, and development pra
 
 ---
 
-## 📝 3. Decision Logging & Wiki Documentation Policy
+## 📝 3. Decision Logging, README & Documentation Policy
 
 - **Mandatory Decision Documentation**: Behind *every* major product requirement or technical design decision, there must be a dedicated page in the project's [GitHub Wiki](https://github.com/debalin/medicine-reminders/wiki) explaining the decision, rationale, and trade-offs.
 - **Central Decision Log**: The root `Home` wiki page must maintain an up-to-date **Decision Log** capturing all key product, UX, and architectural decisions made throughout the lifecycle of the project.
+- **Continuous README Maintenance**: After completing any GitHub issue or major task, inspect `README.md` and update its feature status, architecture tables, or roadmap checklist if needed so `README.md` remains 100% up-to-date.
 
 ---
 
-## 🧪 4. Development & Verification Workflow
+## 💡 4. Proactive Task Discovery & Issue Creation
+
+- **Continuous Backlog Management**: If, while working on any task or bug fix, you discover new edge cases, necessary refactorings, or sub-tasks that fall outside the immediate scope, **proactively create a new GitHub issue** (`gh issue create`) with appropriate labels to track it in the repository backlog.
+
+---
+
+## 🧪 5. Development & Verification Workflow
 
 - **Empirical Verification**: Never claim a feature is complete or a bug is fixed without running automated tests (`./gradlew test`) and verifying clean build compilation (`./gradlew assembleDebug`).
 - **Conventional Commits**: Use clean commit messages adhering to standard prefixes (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `arch:`).
