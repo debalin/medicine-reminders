@@ -29,7 +29,7 @@
 
 - [x] **Senior UX Design & Wireframing:** High-contrast designs for Phone Timeline, Medicines Management, Add/Edit Form, Settings, Widget, and Wear OS Alert Screen.
 - [x] **Data Schema & Architecture:** Room DB schemas supporting `Medicine`, `MedicineSchedule`, `DoseLog`, `MedicineType` iconography, and inventory tracking.
-- [ ] **Multi-Module Initialization:** Setting up root Gradle build with `:app` (phone), `:wear` (Pixel Watch), and `:shared` modules.
+- [x] **Multi-Module Initialization:** Setting up root Gradle build with `:app` (phone), `:wear` (Pixel Watch), and `:shared` modules.
 - [ ] **Room DB & Repository:** Offline-first data persistence, inventory auto-decrementing, and refill alerts.
 - [ ] **Alarm Engine & Fullscreen Activity:** Foreground service playback, `WakeLock` management, and lockscreen overlay bypass.
 - [ ] **Wear OS Data Layer Sync:** `DataClient` & `MessageClient` handlers for bilateral sync and wrist haptic alerts.
